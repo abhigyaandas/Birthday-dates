@@ -1,0 +1,5 @@
+print("John's birthday is on the 25th of January")
+print("Mary's Party and birthday is on the 16 of October")
+print("Ben's Party is on the 9 of april")
+print("Max's birthday is on the 30th of July")
+print("Linda's birthday is on the 10 of november")
